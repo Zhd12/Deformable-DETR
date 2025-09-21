@@ -29,11 +29,11 @@ from torch import Tensor
 import torchvision
 if float(torchvision.__version__[:3]) < 0.5:
     import math
-    # from torchvision.ops.misc import _NewEmptyTensorOp
-    try:
-        from torchvision.ops.misc import _NewEmptyTensorOp
-    except ImportError:
-        from torchvision.ops import _new_empty_tensor as _NewEmptyTensorOp
+    # # from torchvision.ops.misc import _NewEmptyTensorOp
+    # try:
+    #     from torchvision.ops.misc import _NewEmptyTensorOp
+    # except ImportError:
+    #     from torchvision.ops import _new_empty_tensor as _NewEmptyTensorOp
 
 
     def _check_size_scale_factor(dim, size, scale_factor):
